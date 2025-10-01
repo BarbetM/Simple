@@ -1,6 +1,6 @@
 const http = require('http');
-const hostname = '127.0.0.1'; // localhost
-const port = 3000;
+const hostname = process.env.HOST || '0.0.0.0'; // Listen on all interfaces for container
+const port = process.env.PORT || 3000;
 const server = http.createServer((req, res) => {
   // Set the response HTTP header with a 200 OK status and plain text content type
   res.writeHead(200, { 'Content-Type': 'text/plain' });
