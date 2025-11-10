@@ -1,0 +1,15 @@
+{
+  "name": "simple-nodejs-server",
+  "version": "1.0.0",
+  "description": "A simple Node.js HTTP server that responds with Hello World",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["nodejs", "http", "server"],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
