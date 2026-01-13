@@ -1,0 +1,9 @@
+.git
+.gitignore
+README.md
+readme.md
+*.md
+.DS_Store
+.env
+.vscode
+.idea
